@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a6d48f73-dfb0-44ff-82c2-01cb4701e95f}</ProjectGuid>
+    <RootNamespace>simpleble</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)../../simpleble/include;$(ProjectDir)../../dependencies/external;$(ProjectDir)../../simpleble/src/builders;$(ProjectDir)../../simpleble/src;$(ProjectDir)../../dependencies\internal\include;$(ProjectDir)../../simpleble\src\external;$(ProjectDir)../../simpleble\src\backends\common;$(ProjectDir)../../simpleble\src\backends\dongl;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;SIMPLEBLE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;SIMPLEBLE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;SIMPLEBLE_IMPLEMENTATION;_WINDOWS;_USRDLL;SIMPLEBLE_BACKEND_PLAIN=0;SIMPLEBLE_BACKEND_LINUX=0;SIMPLEBLE_BACKEND_WINDOWS=1;SIMPLEBLE_BACKEND_MACOS=0;SIMPLEBLE_BACKEND_IOS=0;SIMPLEBLE_BACKEND_ANDROID=0;SIMPLEBLE_LOG_LEVEL=SIMPLEBLE_LOG_LEVEL_INFO;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;SIMPLEBLE_VERSION="0.11.0";FMT_HEADER_ONLY;/D_WIN32_WINNT=0x0A00;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <DisableSpecificWarnings>4275;4251</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <ObjectFileName>$(IntDir)%(RelativeDir)</ObjectFileName>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;SIMPLEBLE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_common.c" />
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_decode.c" />
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_encode.c" />
+    <ClCompile Include="..\..\simpleble\src\backends\common\AdapterBase.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\common\CharacteristicBase.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\common\DescriptorBase.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\common\ServiceBase.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\AdapterDongl.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\BackendDongl.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\PeripheralDongl.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\basic.pb.c" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\d2h.pb.c" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\h2d.pb.c" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\simpleble.pb.c" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\Protocol.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\ProtocolBase.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\Wire.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\usb\UsbHelper.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\usb\UsbHelperWindows.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\plain\AdapterPlain.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\plain\BackendPlain.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\plain\PeripheralPlain.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\windows\AdapterWindows.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\windows\BackendWinRT.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\windows\MtaManager.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\windows\PeripheralWindows.cpp" />
+    <ClCompile Include="..\..\simpleble\src\backends\windows\Utils.cpp" />
+    <ClCompile Include="..\..\simpleble\src\Config.cpp" />
+    <ClCompile Include="..\..\simpleble\src\Exceptions.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Adapter.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Advanced.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Backend.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Characteristic.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Descriptor.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Peripheral.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Service.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\safe\AdapterSafe.cpp" />
+    <ClCompile Include="..\..\simpleble\src\frontends\safe\PeripheralSafe.cpp" />
+    <ClCompile Include="..\..\simpleble\src\Logging.cpp" />
+    <ClCompile Include="..\..\simpleble\src\Utils.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Adapter.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\AdapterSafe.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Advanced.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Characteristic.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Config.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Descriptor.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Exceptions.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\export.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Logging.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Peripheral.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\PeripheralSafe.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Service.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\SimpleBLE.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Types.h" />
+    <ClInclude Include="..\..\simpleble\include\simpleble\Utils.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\AdapterBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\AdapterBaseTypes.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\BackendBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\BackendUtils.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\CharacteristicBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\DescriptorBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\PeripheralBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\common\ServiceBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\AdapterDongl.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\PeripheralDongl.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\basic.pb.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\d2h.pb.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\h2d.pb.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\simpleble.pb.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\Protocol.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\ProtocolBase.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\Wire.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\usb\UsbHelper.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\usb\UsbHelperWindows.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\plain\AdapterPlain.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\plain\PeripheralPlain.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\windows\AdapterWindows.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\windows\BackendWinRT.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\windows\MtaManager.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\windows\PeripheralWindows.h" />
+    <ClInclude Include="..\..\simpleble\src\backends\windows\Utils.h" />
+    <ClInclude Include="..\..\simpleble\src\CommonUtils.h" />
+    <ClInclude Include="..\..\simpleble\src\frontends\base\Backend.h" />
+    <ClInclude Include="..\..\simpleble\src\LoggingInternal.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="source\frontends">
+      <UniqueIdentifier>{fcd916df-3706-4a47-8b55-b48b01b0c47d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\frontends\base">
+      <UniqueIdentifier>{6ee281e7-ea07-4de1-95ac-67fe10f8c1da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\safe">
+      <UniqueIdentifier>{59fae245-ef06-45fc-bcae-7ef836e38afd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends">
+      <UniqueIdentifier>{3b01a6e0-9692-4b1c-8025-027c64c4e32b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\common">
+      <UniqueIdentifier>{86708134-5796-4182-ab2e-df91ec75383d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\plain">
+      <UniqueIdentifier>{d286a63c-45d1-497f-a2fc-a053fc5380e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\windows">
+      <UniqueIdentifier>{67e1a261-d3a8-4826-8c4d-a1dae0bf2f71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\dongl">
+      <UniqueIdentifier>{bea58174-c654-4f05-863c-50c711d1a41a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\dongl\usb">
+      <UniqueIdentifier>{29f62f98-979a-4ddb-9962-c1b73ce8c3cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\dongl\serial">
+      <UniqueIdentifier>{1cda6416-efb7-41cd-b351-e7645dd9a6b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="dependencies">
+      <UniqueIdentifier>{4df6f263-d9fa-49c6-91ab-a22b1b8dca59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends\protocol">
+      <UniqueIdentifier>{9c846013-db66-49cb-807c-1f08de7229cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{9f7b2526-9953-46eb-992d-ed11884a12a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\simpleble">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Adapter.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Advanced.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Backend.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Characteristic.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Descriptor.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Peripheral.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\base\Service.cpp">
+      <Filter>source\frontends\base</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\safe\AdapterSafe.cpp">
+      <Filter>source\safe</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\frontends\safe\PeripheralSafe.cpp">
+      <Filter>source\safe</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\common\AdapterBase.cpp">
+      <Filter>backends\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\common\CharacteristicBase.cpp">
+      <Filter>backends\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\common\DescriptorBase.cpp">
+      <Filter>backends\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\common\ServiceBase.cpp">
+      <Filter>backends\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\plain\AdapterPlain.cpp">
+      <Filter>backends\plain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\plain\BackendPlain.cpp">
+      <Filter>backends\plain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\plain\PeripheralPlain.cpp">
+      <Filter>backends\plain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\windows\AdapterWindows.cpp">
+      <Filter>backends\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\windows\BackendWinRT.cpp">
+      <Filter>backends\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\windows\MtaManager.cpp">
+      <Filter>backends\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\windows\PeripheralWindows.cpp">
+      <Filter>backends\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\windows\Utils.cpp">
+      <Filter>backends\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\Config.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\Exceptions.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\Logging.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\Utils.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\BackendDongl.cpp">
+      <Filter>backends\dongl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\usb\UsbHelper.cpp">
+      <Filter>backends\dongl\usb</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\usb\UsbHelperWindows.cpp">
+      <Filter>backends\dongl\usb</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\AdapterDongl.cpp">
+      <Filter>backends\dongl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\ProtocolBase.cpp">
+      <Filter>backends\dongl\serial</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\Protocol.cpp">
+      <Filter>backends\dongl\serial</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\serial\Wire.cpp">
+      <Filter>backends\dongl\serial</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\PeripheralDongl.cpp">
+      <Filter>backends\dongl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_common.c">
+      <Filter>dependencies</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_decode.c">
+      <Filter>dependencies</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\dependencies\internal\src\nanopb\pb_encode.c">
+      <Filter>dependencies</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\basic.pb.c">
+      <Filter>backends\protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\d2h.pb.c">
+      <Filter>backends\protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\h2d.pb.c">
+      <Filter>backends\protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\simpleble\src\backends\dongl\protocol\simpleble.pb.c">
+      <Filter>backends\protocol</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Adapter.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\AdapterSafe.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Advanced.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Characteristic.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Config.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Descriptor.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Exceptions.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\export.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Logging.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Peripheral.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\PeripheralSafe.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Service.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\SimpleBLE.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Types.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\include\simpleble\Utils.h">
+      <Filter>include\simpleble</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\frontends\base\Backend.h">
+      <Filter>source\frontends\base</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\AdapterBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\AdapterBaseTypes.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\BackendBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\BackendUtils.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\CharacteristicBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\DescriptorBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\PeripheralBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\common\ServiceBase.h">
+      <Filter>backends\common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\plain\AdapterPlain.h">
+      <Filter>backends\plain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\plain\PeripheralPlain.h">
+      <Filter>backends\plain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\windows\AdapterWindows.h">
+      <Filter>backends\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\windows\BackendWinRT.h">
+      <Filter>backends\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\windows\MtaManager.h">
+      <Filter>backends\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\windows\PeripheralWindows.h">
+      <Filter>backends\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\windows\Utils.h">
+      <Filter>backends\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\CommonUtils.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\LoggingInternal.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\usb\UsbHelper.h">
+      <Filter>backends\dongl\usb</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\usb\UsbHelperWindows.h">
+      <Filter>backends\dongl\usb</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\AdapterDongl.h">
+      <Filter>backends\dongl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\ProtocolBase.h">
+      <Filter>backends\dongl\serial</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\Protocol.h">
+      <Filter>backends\dongl\serial</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\serial\Wire.h">
+      <Filter>backends\dongl\serial</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\PeripheralDongl.h">
+      <Filter>backends\dongl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\basic.pb.h">
+      <Filter>backends\protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\d2h.pb.h">
+      <Filter>backends\protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\h2d.pb.h">
+      <Filter>backends\protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\simpleble\src\backends\dongl\protocol\simpleble.pb.h">
+      <Filter>backends\protocol</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
